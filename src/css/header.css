@@ -1,0 +1,31 @@
+
+.header-style{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 50px;
+  background-color: #121212;
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  z-index: 1000;
+}
+.header-style div {
+  padding-left: 10px;
+}
+
+.header-style button {
+  border: none;
+  background-color:#121212 ;
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: white;
+  cursor: pointer;
+
+}
